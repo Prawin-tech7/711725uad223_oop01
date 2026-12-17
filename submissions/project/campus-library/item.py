@@ -13,3 +13,6 @@ class Item(ABC):
     @abstractmethod
     def loan_days(self):
         ...
+
+    def __str__(self):
+        return self.describe()

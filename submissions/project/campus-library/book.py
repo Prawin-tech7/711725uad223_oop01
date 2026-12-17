@@ -29,3 +29,11 @@ class Book(Item):
 
     def describe(self):
         return f"{self.title} by {self.author} ({self.available} available)"
+
+    def __repr__(self):
+        return f"Book({self.title!r}, {self.author!r}, {self._copies!r})"
+
+    def __eq__(self, other):
+        if type(other) is not Book:
+            return NotImplemented
+        return (self.title, self.author) == (other.title, other.author)
