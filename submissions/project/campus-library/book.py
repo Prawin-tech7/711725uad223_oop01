@@ -37,3 +37,4 @@ class Book(Item):
         if type(other) is not Book:
             return NotImplemented
         return (self.title, self.author) == (other.title, other.author)
+

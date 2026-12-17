@@ -1,3 +1,6 @@
+from errors import LimitReachedError
+
+
 class Member:
     def __init__(self, name, max_books=3):
         self.name = name
@@ -20,3 +23,9 @@ class Member:
 
     def can_borrow(self):
         return len(self._books) < self._max_books
+
+    def take(self, book):
+        if not self.can_borrow():
+            raise LimitReachedError(f"{self.name} has reached the limit of {self.max_books}")
+        self._books.append(book)
+

@@ -25,3 +25,4 @@ class EBook(Book):
         if type(other) is not EBook:
             return NotImplemented
         return (self.title, self.author) == (other.title, other.author)
+
