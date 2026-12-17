@@ -1,0 +1,76 @@
+{
+  "answers": [
+    {
+      "activity": "m1-predict-init",
+      "correct": true,
+      "module": "m1-classes-objects"
+    },
+    {
+      "activity": "m1-predict-alias",
+      "correct": true,
+      "module": "m1-classes-objects"
+    },
+    {
+      "activity": "m1-fill-init",
+      "correct": false,
+      "module": "m1-classes-objects"
+    },
+    {
+      "activity": "m2-predict-class-attr",
+      "correct": true,
+      "module": "m2-encapsulation"
+    },
+    {
+      "activity": "m2-fill-property",
+      "correct": true,
+      "module": "m2-encapsulation"
+    },
+    {
+      "activity": "m2-match-methods",
+      "correct": true,
+      "module": "m2-encapsulation"
+    },
+    {
+      "activity": "m3-predict-override",
+      "correct": false,
+      "module": "m3-inheritance"
+    },
+    {
+      "activity": "m3-fill-super",
+      "correct": true,
+      "module": "m3-inheritance"
+    },
+    {
+      "activity": "m3-predict-diamond",
+      "correct": true,
+      "module": "m3-inheritance"
+    },
+    {
+      "activity": "m4-predict-poly",
+      "correct": true,
+      "module": "m4-polymorphism-abstraction"
+    },
+    {
+      "activity": "m4-predict-abstract",
+      "correct": true,
+      "module": "m4-polymorphism-abstraction"
+    },
+    {
+      "activity": "m5-predict-str-repr",
+      "correct": true,
+      "module": "m5-dunder-methods"
+    },
+    {
+      "activity": "m5-match-dunders",
+      "correct": false,
+      "module": "m5-dunder-methods"
+    },
+    {
+      "activity": "m5-predict-context",
+      "correct": true,
+      "module": "m5-dunder-methods"
+    }
+  ],
+  "start_module": "m1-classes-objects",
+  "taken_at": "2026-12-17T08:07:21Z"
+}
